@@ -429,8 +429,8 @@ export default function App() {
               </button>
 
               <a
-                href="Ahad_Hossen_CV.pdf"
-                download
+                href="/assets/aistudio/Ahad_Hossen_CV_5d7c9c48.pdf"
+                download="Ahad_Hossen_CV.pdf"
                 className="btn-shine hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-skybrand-500 to-skybrand-600 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-skybrand-500/30 hover:-translate-y-0.5 transition-all"
               >
                 <i className="fa-solid fa-cloud-arrow-down" />
@@ -472,8 +472,8 @@ export default function App() {
               </a>
             ))}
             <a
-              href="Ahad_Hossen_CV.pdf"
-              download
+              href="/assets/aistudio/Ahad_Hossen_CV_5d7c9c48.pdf"
+              download="Ahad_Hossen_CV.pdf"
               className="flex items-center justify-center gap-2 mt-2 px-4 py-3 rounded-xl bg-skybrand-500 text-white font-bold text-sm"
             >
               <i className="fa-solid fa-download" /> Download CV
@@ -539,8 +539,8 @@ export default function App() {
               {/* CTA Buttons */}
               <div className="hero-anim-4 mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-4">
                 <a
-                  href="Ahad_Hossen_CV.pdf"
-                  download
+                  href="/assets/aistudio/Ahad_Hossen_CV_5d7c9c48.pdf"
+                  download="Ahad_Hossen_CV.pdf"
                   className="btn-shine inline-flex items-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-r from-navy-900 via-navy-800 to-skybrand-600 dark:from-skybrand-500 dark:to-skybrand-600 text-white font-bold shadow-xl shadow-skybrand-500/25 hover:-translate-y-1 transition-all"
                 >
                   <i className="fa-solid fa-file-arrow-down text-lg" />
