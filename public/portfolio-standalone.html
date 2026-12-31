@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Ahad Hossen | Portfolio</title>
+  <meta name="description" content="Portfolio of Md. Ahad Hossen - BBA in Finance & Banking (2nd Year), Graphics Designer, MS Excel & Data Skills, AI-Assisted Web Development, Leadership & Digital Media." />
+  <meta property="og:title" content="Md. Ahad Hossen | Portfolio" />
+  <meta property="og:description" content="Portfolio of Md. Ahad Hossen - BBA in Finance & Banking (2nd Year), Graphics Designer, MS Excel & Data Skills, AI-Assisted Web Development, Leadership & Digital Media." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', '"Noto Sans Bengali"', 'sans-serif'] },
+          spacing: { 76: '19rem', 84: '21rem' },
+          colors: {
+            navy: { 950: '#040B16', 900: '#0A192F', 850: '#0E2038', 800: '#112240', 700: '#1D3557' },
+            skybrand: { 300: '#7DD3FC', 400: '#38BDF8', 500: '#0EA5E9', 600: '#0284C7', 700: '#0369A1', 800: '#075985', 900: '#0C4A6E' },
+            offwhite: '#F8FAFC',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    .bg-grid-pattern {
+      background-size: 44px 44px;
+      background-image: linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+    }
+    html:not(.dark) .bg-grid-pattern {
+      background-image: linear-gradient(to right, rgba(10, 25, 47, 0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(10, 25, 47, 0.04) 1px, transparent 1px);
+    }
+
+    /* Keyframes */
+    @keyframes heroFadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+    @keyframes floatBadge { 0%, 100% { transform: translateY(0px) translateX(0px); } 50% { transform: translateY(-8px) translateX(4px); } }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes marquee { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes shine { 0% { left: -100%; } 100% { left: 200%; } }
+    @keyframes pulseRing {
+      0%, 100% { transform: scale(0.95); opacity: 0.7; }
+      50% { transform: scale(1.04); opacity: 0.35; }
+    }
+
+    .hero-anim-1 { opacity: 0; animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards; }
+    .hero-anim-2 { opacity: 0; animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.22s forwards; }
+    .hero-anim-3 { opacity: 0; animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.34s forwards; }
+    .hero-anim-4 { opacity: 0; animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.46s forwards; }
+    .hero-anim-photo { opacity: 0; animation: heroFadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards; }
+
+    .animate-float { animation: float 4.5s ease-in-out infinite; }
+    .animate-float-badge { animation: floatBadge 5s ease-in-out infinite; }
+    .animate-spin-slow { animation: spinSlow 24s linear infinite; }
+    .animate-pulse-ring { animation: pulseRing 4s ease-in-out infinite; }
+    .animate-marquee { display: flex; width: max-content; animation: marquee 28s linear infinite; }
+    .animate-marquee:hover { animation-play-state: paused; }
+
+    .typing-cursor {
+      display: inline-block; width: 3px; height: 1.05em; background-color: #38BDF8;
+      margin-left: 4px; vertical-align: middle; animation: blink 0.8s infinite;
+    }
+
+    .btn-shine { position: relative; overflow: hidden; }
+    .btn-shine::after {
+      content: ''; position: absolute; top: 0; left: -100%; width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
+      transform: skewX(-25deg);
+    }
+    .btn-shine:hover::after { animation: shine 0.75s ease-in-out; }
+
+    .spotlight-card { position: relative; overflow: hidden; }
+    .spotlight-card::before {
+      content: ''; position: absolute; inset: 0; opacity: 0; transition: opacity 0.35s;
+      background: radial-gradient(380px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(56, 189, 248, 0.16), transparent 70%);
+      pointer-events: none; z-index: 1;
+    }
+    .spotlight-card:hover::before { opacity: 1; }
+
+    .tilt-card { transition: transform 0.2s ease-out; transform-style: preserve-3d; }
+
+    .reveal {
+      opacity: 0; transform: translateY(30px) scale(0.98);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.show { opacity: 1; transform: translateY(0) scale(1); }
+    .reveal-d1 { transition-delay: 0.08s; }
+    .reveal-d2 { transition-delay: 0.16s; }
+    .reveal-d3 { transition-delay: 0.24s; }
+
+    .lang-ring { transition: stroke-dashoffset 1.4s cubic-bezier(0.22, 1, 0.36, 1); }
+
+    .nav-link.active {
+      background-color: rgba(14, 165, 233, 0.14);
+      color: #38BDF8;
+    }
+
+    .cutout-mask {
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 82%, rgba(0,0,0,0.45) 95%, rgba(0,0,0,0) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 82%, rgba(0,0,0,0.45) 95%, rgba(0,0,0,0) 100%);
+    }
+
+    ::-webkit-scrollbar { width: 7px; }
+    ::-webkit-scrollbar-track { background: #040B16; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(#38BDF8, #0284C7); border-radius: 999px; }
+  </style>
+</head>
+
+<body class="bg-offwhite text-navy-900 dark:bg-navy-950 dark:text-offwhite transition-colors duration-500 antialiased selection:bg-skybrand-400 selection:text-navy-950">
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-skybrand-400 via-white to-skybrand-500 z-[70]" style="width: 0%;"></div>
+
+  <!-- FLOATING GLASS NAVBAR -->
+  <div class="fixed top-3 left-0 right-0 z-50 px-3 sm:px-6 pointer-events-none">
+    <header class="max-w-6xl mx-auto pointer-events-auto rounded-2xl backdrop-blur-xl bg-white/80 dark:bg-navy-900/75 border border-slate-200/80 dark:border-skybrand-400/20 shadow-lg shadow-navy-950/10 transition-all">
+      <div class="px-4 sm:px-6 flex items-center justify-between h-16">
+        <a href="#home" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-navy-900 via-navy-700 to-skybrand-400 flex items-center justify-center text-white font-extrabold text-base shadow-md shadow-skybrand-500/25 group-hover:rotate-6 transition-transform">
+            AH
+          </div>
+          <div class="leading-none">
+            <span class="font-extrabold text-base tracking-tight text-navy-900 dark:text-white">Ahad Hossen</span>
+            <span class="block text-[10px] font-semibold uppercase tracking-widest text-skybrand-600 dark:text-skybrand-400 mt-0.5">Portfolio</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-1 text-sm font-semibold">
+          <a href="#home" class="nav-link active px-3.5 py-2 rounded-xl hover:text-skybrand-500 transition-all">Home</a>
+          <a href="#about" class="nav-link px-3.5 py-2 rounded-xl hover:text-skybrand-500 transition-all">About</a>
+          <a href="#skills" class="nav-link px-3.5 py-2 rounded-xl hover:text-skybrand-500 transition-all">Skills</a>
+          <a href="#experience" class="nav-link px-3.5 py-2 rounded-xl hover:text-skybrand-500 transition-all">Experience</a>
+          <a href="#education" class="nav-link px-3.5 py-2 rounded-xl hover:text-skybrand-500 transition-all">Education</a>
+          <a href="#certifications" class="nav-link px-3.5 py-2 rounded-xl hover:text-skybrand-500 transition-all">Achievements</a>
+          <a href="#contact" class="nav-link px-3.5 py-2 rounded-xl hover:text-skybrand-500 transition-all">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <button id="theme-toggle" aria-label="Toggle Day/Night Mode" class="w-10 h-10 rounded-xl flex items-center justify-center bg-slate-100 dark:bg-navy-800 border border-slate-200 dark:border-skybrand-400/25 text-navy-900 dark:text-skybrand-400 hover:scale-105 transition-all cursor-pointer" title="Day / Night Mode">
+            <i id="theme-icon" class="fa-solid fa-sun"></i>
+          </button>
+
+          <a href="Ahad_Hossen_CV.pdf" download class="btn-shine hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-skybrand-500 to-skybrand-600 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-skybrand-500/30 hover:-translate-y-0.5 transition-all">
+            <i class="fa-solid fa-cloud-arrow-down"></i><span>Download CV</span>
+          </a>
+
+          <button id="mobile-menu-btn" aria-label="Menu" class="lg:hidden w-10 h-10 rounded-xl flex items-center justify-center bg-slate-100 dark:bg-navy-800 border border-slate-200 dark:border-navy-700 cursor-pointer">
+            <i id="menu-icon" class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200/70 dark:border-navy-700/70 px-4 py-4 space-y-1.5">
+        <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-skybrand-500/10 font-semibold text-sm">Home</a>
+        <a href="#about" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-skybrand-500/10 font-semibold text-sm">About</a>
+        <a href="#skills" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-skybrand-500/10 font-semibold text-sm">Skills</a>
+        <a href="#experience" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-skybrand-500/10 font-semibold text-sm">Experience</a>
+        <a href="#education" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-skybrand-500/10 font-semibold text-sm">Education</a>
+        <a href="#certifications" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-skybrand-500/10 font-semibold text-sm">Achievements</a>
+        <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl hover:bg-skybrand-500/10 font-semibold text-sm">Contact</a>
+        <a href="Ahad_Hossen_CV.pdf" download class="flex items-center justify-center gap-2 mt-2 px-4 py-3 rounded-xl bg-skybrand-500 text-white font-bold text-sm">
+          <i class="fa-solid fa-download"></i> Download CV
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <!-- 1. HERO SECTION -->
+  <section id="home" class="relative min-h-screen flex flex-col justify-between pt-28 pb-0 bg-grid-pattern overflow-hidden">
+    <canvas id="hero-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-0 opacity-70"></canvas>
+
+    <div class="absolute top-16 left-[-8%] w-[32rem] h-[32rem] bg-skybrand-500/15 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-12 right-[-6%] w-[28rem] h-[28rem] bg-skybrand-400/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto py-8 relative z-10">
+      <div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-12">
+
+        <!-- Left (PC) / Bottom (Mobile): Staggered Animated Intro -->
+        <div class="w-full lg:w-[56%] text-center lg:text-left">
+          <div class="hero-anim-1 inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/85 dark:bg-navy-800/80 backdrop-blur border border-skybrand-400/40 shadow-sm mb-5">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-skybrand-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-skybrand-500"></span>
+            </span>
+            <span class="text-xs font-bold tracking-wide text-navy-900 dark:text-skybrand-300">Finance &amp; Banking • Graphics &amp; AI</span>
+          </div>
+
+          <div class="hero-anim-2">
+            <p class="text-base sm:text-lg font-bold tracking-wide text-skybrand-600 dark:text-skybrand-400 mb-1">Hello, I'm</p>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-transparent bg-clip-text bg-gradient-to-r from-navy-900 via-skybrand-600 to-navy-800 dark:from-white dark:via-skybrand-300 dark:to-skybrand-500">
+              Md. Ahad Hossen
+            </h1>
+          </div>
+
+          <div class="hero-anim-2 mt-4 inline-flex items-center justify-center lg:justify-start gap-2 text-lg sm:text-2xl font-bold text-slate-700 dark:text-slate-200 min-h-[2.2rem]">
+            <span class="text-skybrand-500 font-extrabold">&gt;</span>
+            <span id="typing-text"></span><span class="typing-cursor"></span>
+          </div>
+
+          <p class="hero-anim-3 mt-5 text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
+            BBA student in <strong class="text-navy-900 dark:text-skybrand-300">Finance and Banking (2nd Year)</strong> at Begum Rokeya University, Rangpur — combining analytical precision in MS Excel with creative graphics design, AI-powered productivity, and active campus leadership.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-anim-4 mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+            <a href="Ahad_Hossen_CV.pdf" download class="btn-shine inline-flex items-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-r from-navy-900 via-navy-800 to-skybrand-600 dark:from-skybrand-500 dark:to-skybrand-600 text-white font-bold shadow-xl shadow-skybrand-500/25 hover:-translate-y-1 transition-all">
+              <i class="fa-solid fa-file-arrow-down text-lg"></i>
+              <span>Download CV</span>
+            </a>
+
+            <a href="https://wa.me/8801806004195?text=Hello%20Ahad%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-7 py-4 rounded-2xl bg-white/90 dark:bg-navy-800/80 backdrop-blur border border-slate-200 dark:border-skybrand-400/30 text-navy-900 dark:text-white hover:border-emerald-400 hover:-translate-y-1 transition-all font-bold shadow-lg">
+              <i class="fa-brands fa-whatsapp text-xl text-emerald-500"></i>
+              <span>WhatsApp Me</span>
+            </a>
+          </div>
+
+          <!-- Social Dock -->
+          <div class="hero-anim-4 mt-9 inline-flex items-center gap-3 p-2 rounded-2xl bg-white/80 dark:bg-navy-900/80 backdrop-blur border border-slate-200/80 dark:border-navy-700/80 shadow-sm">
+            <span class="pl-2 pr-1 text-[11px] font-bold uppercase tracking-widest text-slate-400">Connect</span>
+            <a href="https://www.linkedin.com/in/md-ahad-hossen-06236a40a/" target="_blank" rel="noopener noreferrer" title="LinkedIn" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-navy-800 flex items-center justify-center text-[#0A66C2] hover:bg-[#0A66C2] hover:text-white hover:scale-110 transition-all">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://www.facebook.com/share/1EeT7HTuum/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" title="Facebook" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-navy-800 flex items-center justify-center text-[#1877F2] hover:bg-[#1877F2] hover:text-white hover:scale-110 transition-all">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://wa.me/8801806004195" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-navy-800 flex items-center justify-center text-[#25D366] hover:bg-[#25D366] hover:text-white hover:scale-110 transition-all">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+            </a>
+            <a href="mailto:aahad4045@gmail.com" title="Email" class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-navy-800 flex items-center justify-center text-skybrand-500 hover:bg-skybrand-500 hover:text-white hover:scale-110 transition-all">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right (PC) / Top (Mobile): 3D Studio Arch Photo Frame (Passport & Cutout Ready) -->
+        <div class="w-full lg:w-[44%] flex justify-center hero-anim-photo">
+          <div id="hero-tilt" class="tilt-card group relative w-72 h-[22.5rem] sm:w-84 sm:h-[26rem] lg:w-[23rem] lg:h-[28.5rem] flex items-end justify-center">
+
+            <div class="absolute top-6 w-64 h-64 sm:w-72 sm:h-72 rounded-full bg-gradient-to-tr from-skybrand-500/35 via-skybrand-300/20 to-navy-700/30 blur-2xl animate-pulse-ring pointer-events-none"></div>
+            <div class="absolute top-4 w-64 h-64 sm:w-76 sm:h-76 rounded-full border border-dashed border-skybrand-400/35 animate-spin-slow pointer-events-none"></div>
+
+            <!-- Studio Arch Pedestal Card -->
+            <div class="relative w-full h-[94%] rounded-t-[11.5rem] rounded-b-[2.2rem] bg-gradient-to-b from-sky-100 via-sky-200/70 to-navy-900/90 dark:from-skybrand-400/20 dark:via-navy-800/75 dark:to-navy-950 border-2 border-white/80 dark:border-skybrand-400/40 shadow-2xl overflow-hidden flex items-end justify-center">
+
+              <!-- Soft inner studio spotlight behind head & shoulders -->
+              <div class="absolute inset-0 pointer-events-none z-0" style="background: radial-gradient(ellipse 72% 58% at 50% 42%, rgba(56, 189, 248, 0.30) 0%, rgba(14, 165, 233, 0.10) 45%, transparent 72%);"></div>
+              <div class="absolute inset-2.5 rounded-t-[11rem] rounded-b-[1.8rem] border border-white/40 dark:border-skybrand-300/20 pointer-events-none z-10"></div>
+
+              <!-- Subtle Edit Button -->
+              <button type="button" id="open-photo-studio" title="Upload or adjust portrait photo" aria-label="Upload or adjust portrait photo" class="absolute top-4 right-4 z-30 w-9 h-9 rounded-full bg-navy-950/65 hover:bg-skybrand-500 text-white border border-white/25 backdrop-blur-md flex items-center justify-center shadow-lg transition-all opacity-80 sm:opacity-0 sm:group-hover:opacity-100 focus:opacity-100 cursor-pointer">
+                <i class="fa-solid fa-camera text-xs"></i>
+              </button>
+
+              <!-- Portrait Image -->
+              <img
+                id="hero-photo"
+                src="profile.png"
+                alt="Md. Ahad Hossen"
+                draggable="false"
+                class="relative z-10 select-none w-[96%] h-[92%] object-contain object-bottom mb-4 cutout-mask drop-shadow-[0_14px_26px_rgba(14,165,233,0.38)] transition-transform duration-150"
+                style="transform: translate(0%, 0%) scale(1); transform-origin: 50% 85%;"
+              />
+
+              <!-- Fallback Upload Trigger -->
+              <button type="button" id="photo-fallback" class="hidden flex-col items-center justify-center w-full h-full text-center px-7 pb-20 pt-10 text-navy-900 dark:text-skybrand-300 relative z-10 cursor-pointer hover:scale-[1.02] transition-transform">
+                <div class="w-24 h-24 rounded-full bg-white/60 dark:bg-skybrand-500/15 border-2 border-dashed border-skybrand-500/50 flex items-center justify-center mb-4 shadow-inner">
+                  <i class="fa-solid fa-user-tie text-5xl text-skybrand-600 dark:text-skybrand-300 opacity-85"></i>
+                </div>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold shadow-lg shadow-skybrand-500/25 mb-2.5 transition-colors">
+                  <i class="fa-solid fa-cloud-arrow-up"></i> Upload Passport Photo
+                </span>
+                <span class="text-[11px] font-medium text-slate-600 dark:text-slate-300 leading-snug max-w-[14rem]">
+                  Supports transparent PNG cutouts or passport photos (auto BG removal included).
+                </span>
+              </button>
+
+              <!-- Smooth bottom studio fade -->
+              <div class="absolute bottom-0 left-0 right-0 h-28 bg-gradient-to-t from-navy-950/90 via-navy-950/45 to-transparent pointer-events-none z-10"></div>
+
+              <!-- Bottom Glass Nameplate -->
+              <div class="absolute bottom-3 left-3 right-3 z-20 rounded-2xl backdrop-blur-md bg-navy-950/80 border border-skybrand-400/30 px-4 py-2.5 flex items-center justify-between text-white shadow-lg">
+                <div>
+                  <p class="text-xs font-extrabold tracking-wide">Md. Ahad Hossen</p>
+                  <p class="text-[10px] text-skybrand-300 font-semibold">Finance &amp; Banking • BRUR</p>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/40 text-[10px] font-bold text-emerald-300">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Available
+                </span>
+              </div>
+            </div>
+
+            <!-- Floating Skill Badges Around Photo -->
+            <div class="hidden sm:flex items-center gap-2 absolute top-14 -left-5 z-20 bg-white/95 dark:bg-navy-800/95 backdrop-blur-md border border-slate-200 dark:border-skybrand-400/30 px-3 py-2 rounded-2xl shadow-xl animate-float-badge pointer-events-none">
+              <span class="w-7 h-7 rounded-lg bg-emerald-500/15 text-emerald-500 flex items-center justify-center text-sm"><i class="fa-solid fa-file-excel"></i></span>
+              <span class="text-xs font-bold">Excel &amp; Data</span>
+            </div>
+
+            <div class="hidden sm:flex items-center gap-2 absolute top-28 -right-5 z-20 bg-white/95 dark:bg-navy-800/95 backdrop-blur-md border border-slate-200 dark:border-skybrand-400/30 px-3 py-2 rounded-2xl shadow-xl animate-float pointer-events-none">
+              <span class="w-7 h-7 rounded-lg bg-skybrand-500/15 text-skybrand-500 flex items-center justify-center text-sm"><i class="fa-solid fa-pen-nib"></i></span>
+              <span class="text-xs font-bold">Graphics &amp; AI</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom Infinite Marquee Ticker -->
+    <div class="w-full border-y border-slate-200/80 dark:border-skybrand-400/15 bg-white/75 dark:bg-navy-900/75 backdrop-blur py-3.5 overflow-hidden relative z-10">
+      <div class="animate-marquee gap-10 items-center text-xs sm:text-sm font-bold uppercase tracking-widest text-navy-800 dark:text-skybrand-300">
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Finance &amp; Banking</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> MS Excel Data Analytics</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Graphics Design</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> AI-Assisted Web Dev</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Leadership &amp; Communication</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Digital Media</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Begum Rokeya University</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Finance &amp; Banking</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> MS Excel Data Analytics</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Graphics Design</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> AI-Assisted Web Dev</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Leadership &amp; Communication</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Digital Media</span>
+        <span class="flex items-center gap-3"><i class="fa-solid fa-diamond text-skybrand-500 text-[9px]"></i> Begum Rokeya University</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT SECTION — BENTO GRID -->
+  <section id="about" class="py-24 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-skybrand-500">01 / Profile Overview</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-navy-900 dark:text-white">About Me</h2>
+        </div>
+        <p class="text-sm text-slate-600 dark:text-slate-400 max-w-md">Academic focus, career mission, leadership, and multilingual communication overview.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+
+        <!-- Career Objective + Animated Stats -->
+        <div class="md:col-span-7 spotlight-card bg-white dark:bg-navy-900/90 rounded-3xl p-7 sm:p-9 border border-slate-200 dark:border-navy-700/80 shadow-sm reveal">
+          <div class="relative z-10">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-skybrand-500/10 text-skybrand-600 dark:text-skybrand-400 text-xs font-bold mb-4">
+              <i class="fa-solid fa-bullseye"></i> Career Objective
+            </span>
+            <p class="text-lg sm:text-xl font-semibold text-navy-900 dark:text-white leading-relaxed">
+              "To obtain a responsible position in the <span class="text-skybrand-500">Finance and Banking sector</span> where I can apply my skills, gain experience, and contribute to organizational success."
+            </p>
+            <p class="mt-4 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Pursuing a BBA in Finance &amp; Banking (2nd Year, 2nd Semester) at Begum Rokeya University, Rangpur. Equipped with analytical data skills in MS Excel, professional remote design experience, modern AI tools, and practical involvement in student leadership and digital media communication.
+            </p>
+            <div class="grid grid-cols-3 gap-4 mt-7 pt-6 border-t border-slate-200 dark:border-navy-700">
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-skybrand-500"><span class="counter" data-target="4.75" data-decimals="2">0</span></p>
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">HSC GPA / 5.00</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-skybrand-500"><span class="counter" data-target="4.50" data-decimals="2">0</span></p>
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">SSC GPA / 5.00</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-skybrand-500"><span class="counter" data-target="10" data-decimals="0">0</span>+</p>
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400">Software &amp; AI Tools</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Details with One-Click Copy -->
+        <div class="md:col-span-5 bg-gradient-to-br from-navy-900 via-navy-800 to-skybrand-900/90 text-white rounded-3xl p-7 sm:p-8 border border-skybrand-400/30 shadow-xl flex flex-col justify-between reveal reveal-d1">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-xs font-bold uppercase tracking-widest text-skybrand-300">Personal Details</span>
+              <i class="fa-solid fa-id-card text-skybrand-400 text-xl"></i>
+            </div>
+            <div class="space-y-4 text-sm">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot text-skybrand-400 mt-1 w-4"></i>
+                <div><p class="text-[11px] text-slate-400">Address</p><p class="font-semibold">Sardar Para, Cadet College, Rangpur-5404</p></div>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-start gap-3">
+                  <i class="fa-solid fa-phone text-skybrand-400 mt-1 w-4"></i>
+                  <div><p class="text-[11px] text-slate-400">Phone / WhatsApp</p><p class="font-semibold">+8801806004195</p></div>
+                </div>
+                <button onclick="copyText('+8801806004195', 'Phone number copied!')" title="Copy Phone" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-skybrand-500 flex items-center justify-center text-xs transition-colors cursor-pointer">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-start gap-3">
+                  <i class="fa-solid fa-envelope text-skybrand-400 mt-1 w-4"></i>
+                  <div><p class="text-[11px] text-slate-400">Email</p><p class="font-semibold">aahad4045@gmail.com</p></div>
+                </div>
+                <button onclick="copyText('aahad4045@gmail.com', 'Email address copied!')" title="Copy Email" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-skybrand-500 flex items-center justify-center text-xs transition-colors cursor-pointer">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-university text-skybrand-400 mt-1 w-4"></i>
+                <div><p class="text-[11px] text-slate-400">University</p><p class="font-semibold">Begum Rokeya University, Rangpur</p></div>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center justify-between px-4 py-3 rounded-xl bg-white/10 hover:bg-skybrand-500 text-sm font-bold transition-colors">
+            <span>Get in Touch</span><i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Language Proficiency Row -->
+        <div class="md:col-span-12 spotlight-card bg-white dark:bg-navy-900/90 rounded-3xl p-7 sm:p-8 border border-slate-200 dark:border-navy-700/80 shadow-sm reveal reveal-d2">
+          <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div class="lg:w-1/3">
+              <span class="text-xs font-bold uppercase tracking-widest text-skybrand-500">Communication</span>
+              <h3 class="text-xl font-extrabold mt-1 flex items-center gap-2"><i class="fa-solid fa-language text-skybrand-500"></i> Language Proficiency</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-2">Effective communication across regional and international business languages.</p>
+            </div>
+
+            <div class="lg:w-2/3 grid grid-cols-1 sm:grid-cols-3 gap-5">
+              <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-navy-950/60 border border-slate-200/70 dark:border-navy-800">
+                <div class="relative w-16 h-16 shrink-0">
+                  <svg class="w-full h-full -rotate-90" viewBox="0 0 64 64">
+                    <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="5" class="text-slate-200 dark:text-navy-800"/>
+                    <circle class="lang-ring" data-offset="0" cx="32" cy="32" r="28" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linecap="round" stroke-dasharray="176" stroke-dashoffset="176"/>
+                  </svg>
+                  <span class="absolute inset-0 flex items-center justify-center text-xs font-extrabold">100%</span>
+                </div>
+                <div><p class="font-bold text-sm">Bangla</p><p class="text-xs text-skybrand-500 font-semibold">Fluent</p></div>
+              </div>
+
+              <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-navy-950/60 border border-slate-200/70 dark:border-navy-800">
+                <div class="relative w-16 h-16 shrink-0">
+                  <svg class="w-full h-full -rotate-90" viewBox="0 0 64 64">
+                    <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="5" class="text-slate-200 dark:text-navy-800"/>
+                    <circle class="lang-ring" data-offset="44" cx="32" cy="32" r="28" fill="none" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" stroke-dasharray="176" stroke-dashoffset="176"/>
+                  </svg>
+                  <span class="absolute inset-0 flex items-center justify-center text-xs font-extrabold">75%</span>
+                </div>
+                <div><p class="font-bold text-sm">English</p><p class="text-xs text-skybrand-500 font-semibold">Intermediate</p></div>
+              </div>
+
+              <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 dark:bg-navy-950/60 border border-slate-200/70 dark:border-navy-800">
+                <div class="relative w-16 h-16 shrink-0">
+                  <svg class="w-full h-full -rotate-90" viewBox="0 0 64 64">
+                    <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="5" class="text-slate-200 dark:text-navy-800"/>
+                    <circle class="lang-ring" data-offset="62" cx="32" cy="32" r="28" fill="none" stroke="#7DD3FC" stroke-width="5" stroke-linecap="round" stroke-dasharray="176" stroke-dashoffset="176"/>
+                  </svg>
+                  <span class="absolute inset-0 flex items-center justify-center text-xs font-extrabold">65%</span>
+                </div>
+                <div><p class="font-bold text-sm">Hindi</p><p class="text-xs text-skybrand-500 font-semibold">Listening</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS SECTION — INTERACTIVE FILTER + REAL APPLICATION ICONS -->
+  <section id="skills" class="py-24 bg-slate-100/80 dark:bg-navy-900/50 border-y border-slate-200/80 dark:border-navy-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-skybrand-500">02 / Technical Arsenal</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-navy-900 dark:text-white">Software, Design &amp; AI Skills</h2>
+        </div>
+
+        <div class="inline-flex flex-wrap gap-2 p-1.5 rounded-2xl bg-white dark:bg-navy-950 border border-slate-200 dark:border-navy-700 shadow-sm">
+          <button onclick="filterSkills('all', this)" class="skill-tab active px-4 py-2 rounded-xl text-xs font-bold bg-skybrand-500 text-white transition-all cursor-pointer">All Tools</button>
+          <button onclick="filterSkills('office', this)" class="skill-tab px-4 py-2 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-skybrand-500 transition-all cursor-pointer">Office &amp; Data</button>
+          <button onclick="filterSkills('design', this)" class="skill-tab px-4 py-2 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-skybrand-500 transition-all cursor-pointer">Design Studio</button>
+          <button onclick="filterSkills('ai', this)" class="skill-tab px-4 py-2 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-skybrand-500 transition-all cursor-pointer">AI &amp; Web</button>
+        </div>
+      </div>
+
+      <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- MS Excel -->
+        <div data-cat="office" class="skill-item spotlight-card bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-navy-700/80 hover:border-skybrand-400 hover:-translate-y-1 transition-all reveal">
+          <div class="relative z-10">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-3.5">
+                <svg class="w-11 h-11" viewBox="0 0 48 48"><rect x="14" y="6" width="28" height="36" rx="3" fill="#185C37"/><rect x="24" y="6" width="18" height="12" rx="2" fill="#33C481"/><rect x="24" y="18" width="18" height="12" fill="#21A366"/><rect x="24" y="30" width="18" height="12" rx="2" fill="#107C41"/><rect x="4" y="12" width="24" height="24" rx="3" fill="#107C41"/><path d="M10.5 18.5L14.5 24L10.3 29.5H13.3L16 25.8L18.7 29.5H21.7L17.5 24L21.5 18.5H18.5L16 22L13.5 18.5H10.5Z" fill="#FFF"/></svg>
+                <div><h3 class="font-bold text-base">MS Excel</h3><p class="text-[11px] font-semibold text-emerald-500">Data &amp; Spreadsheets</p></div>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-500 text-[10px] font-bold">Core</span>
+            </div>
+            <div class="flex flex-wrap gap-1.5 text-[11px] font-medium">
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-navy-800">Data Entry</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-navy-800">Formulas</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-navy-800">Sorting &amp; Filtering</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-navy-800">Charts</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- MS Word & PowerPoint -->
+        <div data-cat="office" class="skill-item spotlight-card bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-navy-700/80 hover:border-skybrand-400 hover:-translate-y-1 transition-all reveal">
+          <div class="relative z-10">
+            <div class="flex items-center gap-2.5 mb-4">
+              <svg class="w-10 h-10" viewBox="0 0 48 48"><rect x="14" y="6" width="28" height="36" rx="3" fill="#185ABD"/><rect x="14" y="6" width="28" height="9" rx="2" fill="#41A5EE"/><rect x="14" y="15" width="28" height="9" fill="#2B7CD3"/><rect x="4" y="12" width="24" height="24" rx="3" fill="#185ABD"/><path d="M9 18.5H11.8L13.7 26.2L15.8 18.5H18.3L20.3 26.2L22.3 18.5H25L21.8 29.5H19.1L17 22.1L14.9 29.5H12.2L9 18.5Z" fill="#FFF"/></svg>
+              <svg class="w-10 h-10" viewBox="0 0 48 48"><circle cx="28" cy="24" r="16" fill="#C43E1C"/><path d="M28 8A16 16 0 0 1 44 24H28V8Z" fill="#FF8F6B"/><rect x="4" y="12" width="24" height="24" rx="3" fill="#C43E1C"/><path d="M11 18.5H16.5C19 18.5 20.6 20 20.6 22.3C20.6 24.6 19 26.1 16.5 26.1H13.7V29.5H11V18.5ZM13.7 20.7V23.9H16.1C17.3 23.9 18 23.3 18 22.3C18 21.3 17.3 20.7 16.1 20.7H13.7Z" fill="#FFF"/></svg>
+              <div><h3 class="font-bold text-base">Word &amp; PowerPoint</h3><p class="text-[11px] font-semibold text-skybrand-500">Office Productivity</p></div>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">Executive documentation, business reporting, and corporate slide presentations.</p>
+          </div>
+        </div>
+
+        <!-- Adobe Photoshop -->
+        <div data-cat="design" class="skill-item spotlight-card bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-navy-700/80 hover:border-skybrand-400 hover:-translate-y-1 transition-all reveal">
+          <div class="relative z-10">
+            <div class="flex items-center gap-3.5 mb-3">
+              <svg class="w-11 h-11" viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" rx="9" fill="#001E36"/><text x="24" y="31" text-anchor="middle" fill="#31A8FF" font-family="Arial, sans-serif" font-weight="800" font-size="20">Ps</text></svg>
+              <div><h3 class="font-bold text-base">Adobe Photoshop</h3><p class="text-[11px] font-semibold text-skybrand-400">Image &amp; Creatives</p></div>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300">Social media banners, photo retouching, and visual marketing campaigns.</p>
+          </div>
+        </div>
+
+        <!-- Adobe Illustrator & Canva -->
+        <div data-cat="design" class="skill-item spotlight-card bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-navy-700/80 hover:border-skybrand-400 hover:-translate-y-1 transition-all reveal">
+          <div class="relative z-10">
+            <div class="flex items-center gap-2.5 mb-3">
+              <svg class="w-10 h-10" viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" rx="9" fill="#330000"/><text x="24" y="31" text-anchor="middle" fill="#FF9A00" font-family="Arial, sans-serif" font-weight="800" font-size="20">Ai</text></svg>
+              <svg class="w-10 h-10" viewBox="0 0 48 48"><defs><linearGradient id="cG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00C4CC"/><stop offset="100%" stop-color="#7D2AE8"/></linearGradient></defs><circle cx="24" cy="24" r="20" fill="url(#cG)"/><text x="24" y="30" text-anchor="middle" fill="#FFF" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="18">C</text></svg>
+              <div><h3 class="font-bold text-base">Illustrator &amp; Canva</h3><p class="text-[11px] font-semibold text-amber-500">Branding &amp; Vectors</p></div>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300">Clean vector logos, brand identity kits, and rapid digital posters.</p>
+          </div>
+        </div>
+
+        <!-- HTML, CSS, JS -->
+        <div data-cat="ai" class="skill-item spotlight-card bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-navy-700/80 hover:border-skybrand-400 hover:-translate-y-1 transition-all reveal">
+          <div class="relative z-10">
+            <div class="flex items-center gap-2 mb-3">
+              <svg class="w-9 h-9" viewBox="0 0 32 32"><path fill="#E44D26" d="M5.9 27.2L3.7 2h24.6l-2.2 25.2L16 30z"/><path fill="#F16529" d="M16 27.8l8.1-2.2 1.9-21.5H16z"/><path fill="#FFF" d="M16 13.4v3.1h3.7l-.3 3.9-3.4.9v3.2l6.4-1.8.8-8.8H16zm0-6.2v3.1h7.3l.3-3.1H16z"/></svg>
+              <svg class="w-9 h-9" viewBox="0 0 32 32"><path fill="#1572B6" d="M5.9 27.2L3.7 2h24.6l-2.2 25.2L16 30z"/><path fill="#33A9DC" d="M16 27.8l8.1-2.2 1.9-21.5H16z"/><path fill="#FFF" d="M16 13.2h4.1l.3-3.2H16V6.9h7.6l-.9 9.4H16z"/></svg>
+              <svg class="w-9 h-9 rounded-md" viewBox="0 0 32 32"><rect width="32" height="32" rx="4" fill="#F7DF1E"/><path d="M21.2 24.4c.6 1 1.4 1.7 2.8 1.7 1.2 0 1.9-.6 1.9-1.4 0-1-.8-1.3-2.1-1.9l-.7-.3c-2.1-.9-3.5-2-3.5-4.3 0-2.1 1.6-3.8 4.2-3.8 1.8 0 3.1.6 4.1 2.3l-2.2 1.4c-.5-.9-1-1.2-1.9-1.2-.8 0-1.4.5-1.4 1.2 0 .9.5 1.2 1.8 1.8l.7.3c2.4 1 3.8 2.1 3.8 4.4 0 2.5-2 3.9-4.7 3.9-2.6 0-4.3-1.2-5.1-2.9l2.4-1.2zm-9.6.2c.5.8.9 1.5 1.9 1.5 1 0 1.6-.4 1.6-1.9V14.8h2.9v9.5c0 2.9-1.7 4.2-4.2 4.2-2.3 0-3.6-1.2-4.2-2.6l2-1.3z" fill="#000"/></svg>
+              <div class="ml-1"><h3 class="font-bold text-base">HTML, CSS &amp; JS</h3><p class="text-[11px] font-semibold text-skybrand-500">Web Basics</p></div>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300">Building clean, structured &amp; responsive front-end web interfaces.</p>
+          </div>
+        </div>
+
+        <!-- AI Ecosystem -->
+        <div data-cat="ai" class="skill-item spotlight-card bg-white dark:bg-navy-900 rounded-2xl p-6 border border-slate-200 dark:border-navy-700/80 hover:border-skybrand-400 hover:-translate-y-1 transition-all reveal">
+          <div class="relative z-10">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="w-9 h-9 rounded-lg bg-[#10A37F]/15 text-[#10A37F] flex items-center justify-center"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22.28 9.82a5.98 5.98 0 0 0-.52-4.91 6.05 6.05 0 0 0-6.51-2.9A6.07 6.07 0 0 0 4.98 4.18a5.98 5.98 0 0 0-4 2.9 6.05 6.05 0 0 0 .74 7.1 5.98 5.98 0 0 0 .51 4.91 6.05 6.05 0 0 0 6.51 2.9A5.98 5.98 0 0 0 13.26 24a6.06 6.06 0 0 0 5.77-4.21 5.99 5.99 0 0 0 4-2.9 6.06 6.06 0 0 0-.75-7.07z"/></svg></span>
+              <span class="w-9 h-9 rounded-lg bg-skybrand-500/15 flex items-center justify-center"><svg class="w-5 h-5" viewBox="0 0 24 24"><path fill="#38BDF8" d="M12 2C12.3 7.3 16.7 11.7 22 12c-5.3.3-9.7 4.7-10 10-.3-5.3-4.7-9.7-10-10 5.3-.3 9.7-4.7 10-10z"/></svg></span>
+              <span class="w-9 h-9 rounded-lg bg-[#D97757]/15 text-[#D97757] flex items-center justify-center"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l1.6 5.9 5.3-3-3 5.3L22 12l-6.1 1.8 3 5.3-5.3-3L12 22l-1.6-5.9-5.3 3 3-5.3L2 12l6.1-1.8-3-5.3 5.3 3z"/></svg></span>
+              <div class="ml-1"><h3 class="font-bold text-sm">AI Suite &amp; AI Web Dev</h3><p class="text-[11px] font-semibold text-skybrand-500">Modern Workflow</p></div>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300">ChatGPT, Google Gemini, Claude, Google AI Studio &amp; Antigravity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EXPERIENCE & VOLUNTEERING -->
+  <section id="experience" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-skybrand-500">03 / Career &amp; Leadership</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-navy-900 dark:text-white">Experience &amp; Volunteering</h2>
+      </div>
+
+      <div class="space-y-8 max-w-5xl mx-auto">
+        <!-- Existing: Dreamland IT Institute -->
+        <div class="group grid grid-cols-1 md:grid-cols-12 rounded-3xl overflow-hidden border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 shadow-sm hover:shadow-2xl hover:border-skybrand-400 transition-all reveal">
+          <div class="md:col-span-4 bg-gradient-to-br from-navy-900 to-navy-800 text-white p-7 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-skybrand-500/20 text-skybrand-300 text-xs font-bold mb-4">Work Experience</span>
+              <p class="text-sm font-bold text-skybrand-400"><i class="fa-regular fa-calendar mr-2"></i>Mar 2023 – Nov 2023</p>
+              <p class="text-xs text-slate-300 mt-1">Remote Position</p>
+            </div>
+            <div class="mt-6 flex items-center gap-2 text-xs font-semibold text-slate-300">
+              <i class="fa-solid fa-building text-skybrand-400"></i> Dreamland IT Institute
+            </div>
+          </div>
+          <div class="md:col-span-8 p-7 sm:p-8 flex flex-col justify-center">
+            <h3 class="text-2xl font-extrabold text-navy-900 dark:text-white group-hover:text-skybrand-500 transition-colors">Graphics Designer (Remote)</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Created promotional graphics, social media creatives, and visual assets using Photoshop &amp; Illustrator.</li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Maintained remote collaboration and timely delivery across multiple design sprints.</li>
+            </ul>
+            <div class="flex flex-wrap gap-2 mt-5">
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Photoshop</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Illustrator</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Remote Collaboration</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Existing: IPCS, Santhia -->
+        <div class="group grid grid-cols-1 md:grid-cols-12 rounded-3xl overflow-hidden border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 shadow-sm hover:shadow-2xl hover:border-skybrand-400 transition-all reveal reveal-d1">
+          <div class="md:col-span-4 bg-gradient-to-br from-skybrand-600 to-navy-900 text-white p-7 flex flex-col justify-between">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-white text-xs font-bold mb-4">
+                <span class="w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span> Active Volunteer
+              </span>
+              <p class="text-sm font-bold text-skybrand-200"><i class="fa-regular fa-calendar mr-2"></i>Jan 2026 – Present</p>
+              <p class="text-xs text-skybrand-100 mt-1">Community Leadership</p>
+            </div>
+            <div class="mt-6 flex items-center gap-2 text-xs font-semibold text-skybrand-100">
+              <i class="fa-solid fa-people-group"></i> IPCS, Santhia
+            </div>
+          </div>
+          <div class="md:col-span-8 p-7 sm:p-8 flex flex-col justify-center">
+            <h3 class="text-2xl font-extrabold text-navy-900 dark:text-white group-hover:text-skybrand-500 transition-colors">Representative</h3>
+            <p class="text-sm font-semibold text-skybrand-600 dark:text-skybrand-400 mt-1">Ichamati Publication Community, Santhia (IPCS)</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Coordinating community initiatives, outreach programs, and publication activities.</li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Strengthening public engagement, communication, and collaborative teamwork.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- New: Pabna District Students’ Welfare Association -->
+        <div class="group grid grid-cols-1 md:grid-cols-12 rounded-3xl overflow-hidden border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 shadow-sm hover:shadow-2xl hover:border-skybrand-400 transition-all reveal reveal-d2">
+          <div class="md:col-span-4 bg-gradient-to-br from-navy-900 via-navy-800 to-skybrand-800 text-white p-7 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-skybrand-500/20 text-skybrand-300 text-xs font-bold mb-4">Leadership &amp; Organization</span>
+              <p class="text-sm font-bold text-skybrand-300"><i class="fa-regular fa-calendar mr-2"></i>Term: 2026–2027</p>
+              <p class="text-xs text-slate-300 mt-1">Student Welfare Association</p>
+            </div>
+            <div class="mt-6 flex items-center gap-2 text-xs font-semibold text-slate-200">
+              <i class="fa-solid fa-bullhorn text-skybrand-400 shrink-0"></i>
+              <span>Pabna District Students&rsquo; Welfare Association</span>
+            </div>
+          </div>
+          <div class="md:col-span-8 p-7 sm:p-8 flex flex-col justify-center">
+            <h3 class="text-2xl font-extrabold text-navy-900 dark:text-white group-hover:text-skybrand-500 transition-colors">Publicity Secretary</h3>
+            <p class="text-sm font-semibold text-skybrand-600 dark:text-skybrand-400 mt-1">Pabna District Students&rsquo; Welfare Association</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Supporting publicity, media communication, and promotional activities.</li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Sharing organizational updates and information.</li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Helping maintain communication and engagement among students.</li>
+            </ul>
+            <div class="flex flex-wrap gap-2 mt-5">
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Publicity</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Media Communication</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Student Engagement</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- New: BRUR Insiders -->
+        <div class="group grid grid-cols-1 md:grid-cols-12 rounded-3xl overflow-hidden border border-slate-200 dark:border-navy-700 bg-white dark:bg-navy-900 shadow-sm hover:shadow-2xl hover:border-skybrand-400 transition-all reveal reveal-d3">
+          <div class="md:col-span-4 bg-gradient-to-br from-skybrand-700 to-navy-950 text-white p-7 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-skybrand-200 text-xs font-bold mb-4">Digital Media</span>
+              <p class="text-sm font-bold text-skybrand-200"><i class="fa-regular fa-clock mr-2"></i>Duration: One Year</p>
+              <p class="text-xs text-skybrand-100/90 mt-1">University Community</p>
+            </div>
+            <div class="mt-6 flex items-center gap-2 text-xs font-semibold text-skybrand-100">
+              <i class="fa-solid fa-globe text-skybrand-300 shrink-0"></i>
+              <span>BRUR Insiders</span>
+            </div>
+          </div>
+          <div class="md:col-span-8 p-7 sm:p-8 flex flex-col justify-center">
+            <h3 class="text-2xl font-extrabold text-navy-900 dark:text-white group-hover:text-skybrand-500 transition-colors">Page Administrator</h3>
+            <p class="text-sm font-semibold text-skybrand-600 dark:text-skybrand-400 mt-1">BRUR Insiders</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Supporting page administration and promotional activities.</li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Assisting with digital content coordination and communication.</li>
+              <li class="flex items-start gap-2.5"><i class="fa-solid fa-angle-right text-skybrand-500 mt-1"></i> Contributing to audience engagement within the university community.</li>
+            </ul>
+            <div class="flex flex-wrap gap-2 mt-5">
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Page Administration</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Digital Content</span>
+              <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-semibold">Community Engagement</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. EDUCATION — 3-STAGE PROGRESSIVE MILESTONE TRACK -->
+  <section id="education" class="py-24 bg-slate-100/80 dark:bg-navy-900/50 border-y border-slate-200/80 dark:border-navy-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4 reveal">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-skybrand-500">04 / Academic Track</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-navy-900 dark:text-white">Education Milestones</h2>
+        </div>
+        <p class="text-sm text-slate-600 dark:text-slate-400">Consistent academic progression leading to Finance &amp; Banking.</p>
+      </div>
+
+      <div class="relative">
+        <div class="hidden lg:block absolute top-8 left-0 right-0 h-0.5 bg-gradient-to-r from-skybrand-500/30 via-skybrand-400 to-skybrand-500 z-0"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 relative z-10">
+          <!-- SSC -->
+          <div class="bg-white dark:bg-navy-900 rounded-3xl p-7 border border-slate-200 dark:border-navy-700 hover:border-skybrand-400 transition-all shadow-sm reveal">
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-12 h-12 rounded-2xl bg-navy-900 dark:bg-navy-800 text-skybrand-400 font-extrabold flex items-center justify-center border border-skybrand-400/30">01</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-extrabold">GPA: 4.50 / 5.00</span>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">2022 • Rajshahi Board</span>
+            <h3 class="text-lg font-extrabold mt-1 text-navy-900 dark:text-white">Secondary School Certificate (SSC)</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">Bangabandhu Adarsha High School</p>
+          </div>
+
+          <!-- HSC -->
+          <div class="bg-white dark:bg-navy-900 rounded-3xl p-7 border border-slate-200 dark:border-navy-700 hover:border-skybrand-400 transition-all shadow-sm reveal reveal-d1">
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-12 h-12 rounded-2xl bg-navy-900 dark:bg-navy-800 text-skybrand-400 font-extrabold flex items-center justify-center border border-skybrand-400/30">02</span>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-extrabold">GPA: 4.75 / 5.00</span>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">2024 • Rajshahi Board</span>
+            <h3 class="text-lg font-extrabold mt-1 text-navy-900 dark:text-white">Higher Secondary Certificate (HSC)</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">Al-Hera Academy (School &amp; College)</p>
+          </div>
+
+          <!-- BBA 2nd Year 2nd Semester -->
+          <div class="bg-gradient-to-br from-navy-900 via-navy-850 to-navy-800 text-white rounded-3xl p-7 border-2 border-skybrand-400 shadow-xl shadow-skybrand-500/15 reveal reveal-d2">
+            <div class="flex items-center justify-between mb-6">
+              <span class="w-12 h-12 rounded-2xl bg-skybrand-500 text-white font-extrabold flex items-center justify-center shadow-lg shadow-skybrand-500/40">03</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-skybrand-400/20 text-skybrand-300 text-xs font-extrabold">
+                <span class="w-2 h-2 rounded-full bg-skybrand-400 animate-ping"></span> Ongoing
+              </span>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-skybrand-300">2nd Year (2nd Semester) • BBA</span>
+            <h3 class="text-lg font-extrabold mt-1">BBA in Finance &amp; Banking</h3>
+            <p class="text-sm text-slate-300 mt-2">Begum Rokeya University, Rangpur</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ACHIEVEMENTS & CERTIFICATIONS -->
+  <section id="certifications" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-xs font-extrabold uppercase tracking-[0.2em] text-skybrand-500">05 / Credentials</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 text-navy-900 dark:text-white">Achievements &amp; Certifications</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 max-w-6xl mx-auto">
+        <div class="btn-shine bg-white dark:bg-navy-900 rounded-3xl p-8 border-2 border-slate-200 dark:border-skybrand-400/25 shadow-lg relative overflow-hidden hover:-translate-y-1 transition-all flex flex-col reveal">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-skybrand-500/10 rounded-bl-full pointer-events-none"></div>
+          <div class="flex items-center gap-4 mb-5 relative z-10">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-skybrand-500 to-navy-800 text-white flex items-center justify-center text-2xl shadow-lg shrink-0">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-widest text-skybrand-500">Verified Certificate</span>
+              <h3 class="text-lg font-extrabold text-navy-900 dark:text-white leading-snug">Government Certified Computer Training Course</h3>
+            </div>
+          </div>
+          <p class="mt-auto text-sm text-slate-600 dark:text-slate-300 border-t border-slate-200 dark:border-navy-700 pt-4 relative z-10">
+            <i class="fa-solid fa-building-columns text-skybrand-500 mr-2"></i>Bangladesh Youth Technical Computer Training Development Ltd.
+          </p>
+        </div>
+
+        <div class="btn-shine bg-white dark:bg-navy-900 rounded-3xl p-8 border-2 border-slate-200 dark:border-skybrand-400/25 shadow-lg relative overflow-hidden hover:-translate-y-1 transition-all flex flex-col reveal reveal-d1">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-skybrand-500/10 rounded-bl-full pointer-events-none"></div>
+          <div class="flex items-center gap-4 mb-5 relative z-10">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-skybrand-500 to-navy-800 text-white flex items-center justify-center text-2xl shadow-lg shrink-0">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-widest text-skybrand-500">Skill Certification</span>
+              <h3 class="text-lg font-extrabold text-navy-900 dark:text-white leading-snug">DATA ENTRY দিয়ে FREELANCING Certificate</h3>
+            </div>
+          </div>
+          <p class="mt-auto text-sm text-slate-600 dark:text-slate-300 border-t border-slate-200 dark:border-navy-700 pt-4 relative z-10">
+            <i class="fa-solid fa-graduation-cap text-skybrand-500 mr-2"></i>Ten Minute School
+          </p>
+        </div>
+
+        <!-- New Achievement: Sports Week 2026 -->
+        <div class="md:col-span-2 lg:col-span-1 btn-shine bg-white dark:bg-navy-900 rounded-3xl p-8 border-2 border-slate-200 dark:border-skybrand-400/25 shadow-lg relative overflow-hidden hover:-translate-y-1 transition-all flex flex-col reveal reveal-d2">
+          <div class="absolute top-0 right-0 w-24 h-24 bg-skybrand-500/10 rounded-bl-full pointer-events-none"></div>
+          <div class="flex items-center gap-4 mb-5 relative z-10">
+            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-skybrand-500 to-navy-800 text-white flex items-center justify-center text-2xl shadow-lg shrink-0">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-widest text-skybrand-500">Achievement • 2026</span>
+              <h3 class="text-lg font-extrabold text-navy-900 dark:text-white leading-snug">Award for Tireless Effort &amp; Dedication</h3>
+            </div>
+          </div>
+          <div class="mt-auto text-sm text-slate-600 dark:text-slate-300 border-t border-slate-200 dark:border-navy-700 pt-4 space-y-1.5 relative z-10">
+            <p class="font-semibold text-navy-900 dark:text-slate-200"><i class="fa-solid fa-medal text-skybrand-500 mr-2"></i>Sports Week 2026</p>
+            <p><i class="fa-solid fa-building-columns text-skybrand-500 mr-2"></i>Department of Finance &amp; Banking</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 pl-6">Begum Rokeya University, Rangpur</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT COMMAND CENTER -->
+  <section id="contact" class="py-24 bg-slate-100/80 dark:bg-navy-900/50 border-t border-slate-200/80 dark:border-navy-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-[2rem] overflow-hidden bg-white dark:bg-navy-900 border border-slate-200 dark:border-skybrand-400/25 shadow-2xl grid grid-cols-1 lg:grid-cols-12 reveal">
+
+        <div class="lg:col-span-5 bg-gradient-to-br from-navy-950 via-navy-900 to-skybrand-900/80 text-white p-8 sm:p-10 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-widest text-skybrand-400">06 / Contact Hub</span>
+            <h2 class="text-3xl font-extrabold mt-2">Let's Connect</h2>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Interested in hiring or collaborating? Reach me instantly via WhatsApp, Email, LinkedIn, or Facebook.
+            </p>
+
+            <div class="mt-8 space-y-3.5">
+              <div class="flex items-center justify-between gap-2 p-3.5 rounded-2xl bg-white/10 border border-white/10 hover:border-emerald-400 transition-all">
+                <a href="https://wa.me/8801806004195" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 flex-1 min-w-0">
+                  <i class="fa-brands fa-whatsapp text-2xl text-emerald-400 shrink-0"></i>
+                  <div class="min-w-0"><p class="text-[11px] text-slate-300">WhatsApp Direct</p><p class="text-sm font-bold truncate">+8801806004195</p></div>
+                </a>
+                <button onclick="copyText('+8801806004195', 'Phone number copied!')" title="Copy Phone" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-emerald-500 flex items-center justify-center text-xs transition-colors cursor-pointer shrink-0">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 p-3.5 rounded-2xl bg-white/10 border border-white/10 hover:border-skybrand-400 transition-all">
+                <a href="mailto:aahad4045@gmail.com" class="flex items-center gap-3.5 flex-1 min-w-0">
+                  <i class="fa-solid fa-envelope text-xl text-skybrand-400 shrink-0"></i>
+                  <div class="min-w-0"><p class="text-[11px] text-slate-300">Direct Email</p><p class="text-sm font-bold truncate">aahad4045@gmail.com</p></div>
+                </a>
+                <button onclick="copyText('aahad4045@gmail.com', 'Email address copied!')" title="Copy Email" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-skybrand-500 flex items-center justify-center text-xs transition-colors cursor-pointer shrink-0">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-white/15 flex items-center gap-3">
+            <a href="https://www.linkedin.com/in/md-ahad-hossen-06236a40a/" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 rounded-xl bg-white/10 hover:bg-[#0A66C2] text-center text-xs font-bold transition-colors">
+              <i class="fa-brands fa-linkedin-in mr-1.5"></i> LinkedIn
+            </a>
+            <a href="https://www.facebook.com/share/1EeT7HTuum/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 rounded-xl bg-white/10 hover:bg-[#1877F2] text-center text-xs font-bold transition-colors">
+              <i class="fa-brands fa-facebook-f mr-1.5"></i> Facebook
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 p-8 sm:p-10 flex flex-col justify-center">
+          <h3 class="text-2xl font-extrabold text-navy-900 dark:text-white">Send a Direct Message</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 mb-6">Your message will launch directly into my WhatsApp or Email inbox.</p>
+
+          <form class="space-y-4" onsubmit="return false;">
+            <div>
+              <label for="sender-name" class="block text-xs font-bold uppercase tracking-wider mb-1.5 text-slate-600 dark:text-slate-300">Your Name / Company</label>
+              <input type="text" id="sender-name" placeholder="e.g., HR Manager, ABC Bank" class="w-full px-4 py-3.5 rounded-xl bg-slate-100 dark:bg-navy-950 border border-slate-200 dark:border-navy-700 focus:outline-none focus:border-skybrand-400 text-sm" />
+            </div>
+            <div>
+              <label for="sender-message" class="block text-xs font-bold uppercase tracking-wider mb-1.5 text-slate-600 dark:text-slate-300">Message</label>
+              <textarea id="sender-message" rows="4" placeholder="Write your message or interview details..." class="w-full px-4 py-3.5 rounded-xl bg-slate-100 dark:bg-navy-950 border border-slate-200 dark:border-navy-700 focus:outline-none focus:border-skybrand-400 text-sm"></textarea>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <button type="button" onclick="sendViaWhatsApp()" class="btn-shine flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm shadow-lg shadow-emerald-500/20 transition-all cursor-pointer">
+                <i class="fa-brands fa-whatsapp text-lg"></i> Send on WhatsApp
+              </button>
+              <button type="button" onclick="sendViaEmail()" class="btn-shine flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white font-bold text-sm shadow-lg shadow-skybrand-500/20 transition-all cursor-pointer">
+                <i class="fa-solid fa-paper-plane"></i> Send via Email
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 bg-navy-950 text-slate-400 border-t border-navy-800 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; <span id="year"></span> <strong class="text-white">Md. Ahad Hossen</strong> • Rangpur, Bangladesh</p>
+      <p class="text-slate-500">Finance &amp; Banking • Graphics, Data &amp; Leadership</p>
+    </div>
+  </footer>
+
+  <!-- PORTRAIT PHOTO STUDIO MODAL -->
+  <input id="photo-file-input" type="file" accept="image/png,image/jpeg,image/webp" class="hidden" />
+  <div id="photo-modal" class="hidden fixed inset-0 z-[90] flex items-center justify-center p-4 bg-navy-950/75 backdrop-blur-md">
+    <div class="w-full max-w-3xl rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-skybrand-400/30 shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-navy-700 flex items-center justify-between">
+        <div>
+          <h3 class="text-lg font-extrabold text-navy-900 dark:text-white">Portrait Photo Studio</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Upload a passport-size photo or transparent PNG cutout and adjust its fit.</p>
+        </div>
+        <button type="button" id="close-photo-modal" aria-label="Close" class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-navy-800 hover:bg-slate-200 dark:hover:bg-navy-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition-colors cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <!-- Live Preview -->
+        <div class="md:col-span-5 flex flex-col items-center">
+          <div id="photo-dropzone" class="relative w-56 h-[17.5rem] rounded-t-[8rem] rounded-b-[1.8rem] bg-gradient-to-b from-sky-100 via-sky-200/70 to-navy-900/90 dark:from-skybrand-400/20 dark:via-navy-800/75 dark:to-navy-950 border-2 border-white/80 dark:border-skybrand-400/40 shadow-xl overflow-hidden flex items-end justify-center transition-all">
+            <div class="absolute inset-0 pointer-events-none z-0" style="background: radial-gradient(ellipse 72% 58% at 50% 42%, rgba(56, 189, 248, 0.32) 0%, rgba(14, 165, 233, 0.10) 45%, transparent 72%);"></div>
+            <img id="preview-photo" src="" alt="Preview" draggable="false" class="hidden relative z-10 select-none transition-transform duration-150" />
+            <div id="preview-empty" class="text-center px-4 pb-16 text-navy-900 dark:text-skybrand-300 relative z-10">
+              <i class="fa-solid fa-image text-5xl mb-2 opacity-60"></i>
+              <p class="text-xs font-semibold">Drop photo here</p>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-navy-950/90 via-navy-950/45 to-transparent pointer-events-none z-10"></div>
+            <div class="absolute bottom-2.5 left-2.5 right-2.5 z-20 rounded-xl backdrop-blur-md bg-navy-950/80 border border-skybrand-400/30 px-3 py-1.5 flex items-center justify-between text-white">
+              <div>
+                <p class="text-[10px] font-extrabold leading-tight">Md. Ahad Hossen</p>
+                <p class="text-[8px] text-skybrand-300 font-semibold">Finance &amp; Banking</p>
+              </div>
+              <span class="text-[8px] font-bold text-emerald-300">● Live</span>
+            </div>
+            <div id="photo-processing" class="hidden absolute inset-0 z-30 bg-navy-950/60 backdrop-blur-sm items-center justify-center text-white text-xs font-bold gap-2">
+              <i class="fa-solid fa-spinner fa-spin text-skybrand-400"></i> Processing...
+            </div>
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-3 text-center">Preview updates live in both dark &amp; light studio framing.</p>
+        </div>
+
+        <!-- Controls -->
+        <div class="md:col-span-7 space-y-5">
+          <div class="flex flex-wrap gap-2.5">
+            <button type="button" id="btn-upload-photo" class="btn-shine flex-1 min-w-[160px] inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-skybrand-500 hover:bg-skybrand-600 text-white text-xs font-bold shadow-lg shadow-skybrand-500/25 transition-all cursor-pointer">
+              <i class="fa-solid fa-upload"></i><span id="upload-btn-label">Upload Passport Photo</span>
+            </button>
+            <button type="button" id="btn-download-png" class="hidden inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-100 dark:bg-navy-800 hover:bg-slate-200 dark:hover:bg-navy-700 text-navy-900 dark:text-white border border-slate-200 dark:border-navy-700 text-xs font-bold transition-all cursor-pointer">
+              <i class="fa-solid fa-download text-skybrand-500"></i> Save profile.png
+            </button>
+          </div>
+
+          <div>
+            <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Framing Style</span>
+            <div class="grid grid-cols-2 gap-2 p-1 rounded-xl bg-slate-100 dark:bg-navy-950 border border-slate-200 dark:border-navy-700">
+              <button type="button" id="mode-cutout" class="py-2 px-3 rounded-lg text-xs font-bold bg-skybrand-500 text-white shadow transition-all cursor-pointer">
+                <i class="fa-solid fa-wand-magic-sparkles mr-1.5"></i> Studio Cutout
+              </button>
+              <button type="button" id="mode-framed" class="py-2 px-3 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-skybrand-500 transition-all cursor-pointer">
+                <i class="fa-solid fa-crop-simple mr-1.5"></i> Passport Fill
+              </button>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-navy-950/70 border border-slate-200 dark:border-navy-700 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold text-navy-900 dark:text-white">Background Removal (Solid Passport BG)</span>
+              <div class="flex items-center gap-2">
+                <button type="button" id="btn-restore-bg" class="hidden text-[11px] font-bold text-slate-500 hover:text-skybrand-500 transition-colors cursor-pointer">Restore</button>
+                <button type="button" id="btn-remove-bg" disabled class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white text-[11px] font-bold transition-colors cursor-pointer disabled:opacity-45">Auto Remove BG</button>
+              </div>
+            </div>
+            <div class="space-y-1">
+              <div class="flex justify-between text-[11px] text-slate-500 dark:text-slate-400">
+                <span>Edge Tolerance</span>
+                <span id="tol-val" class="font-bold text-skybrand-500">38%</span>
+              </div>
+              <input id="tol-slider" type="range" min="12" max="70" value="38" class="w-full accent-skybrand-500 cursor-pointer" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <div class="flex justify-between text-[11px] mb-1 text-slate-600 dark:text-slate-300">
+                <span class="font-semibold">Zoom</span>
+                <span id="zoom-val" class="font-bold text-skybrand-500">100%</span>
+              </div>
+              <input id="zoom-slider" type="range" min="0.75" max="1.75" step="0.02" value="1" class="w-full accent-skybrand-500 cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[11px] mb-1 text-slate-600 dark:text-slate-300">
+                <span class="font-semibold">Left / Right</span>
+                <span id="x-val" class="font-bold text-skybrand-500">0%</span>
+              </div>
+              <input id="x-slider" type="range" min="-25" max="25" step="1" value="0" class="w-full accent-skybrand-500 cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[11px] mb-1 text-slate-600 dark:text-slate-300">
+                <span class="font-semibold">Up / Down</span>
+                <span id="y-val" class="font-bold text-skybrand-500">0%</span>
+              </div>
+              <input id="y-slider" type="range" min="-20" max="25" step="1" value="0" class="w-full accent-skybrand-500 cursor-pointer" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-6 py-4 border-t border-slate-200 dark:border-navy-700 flex flex-wrap items-center justify-between gap-3 bg-slate-50/70 dark:bg-navy-950/50">
+        <button type="button" id="btn-reset-photo" class="text-xs font-bold text-slate-500 hover:text-rose-500 transition-colors cursor-pointer">Reset to Default</button>
+        <div class="flex items-center gap-2.5">
+          <button type="button" id="btn-cancel-photo" class="px-4 py-2.5 rounded-xl bg-slate-200/80 dark:bg-navy-800 text-navy-900 dark:text-slate-200 text-xs font-bold hover:bg-slate-300/70 dark:hover:bg-navy-700 transition-colors cursor-pointer">Cancel</button>
+          <button type="button" id="btn-apply-photo" class="btn-shine px-5 py-2.5 rounded-xl bg-gradient-to-r from-skybrand-500 to-skybrand-600 text-white text-xs font-bold shadow-lg shadow-skybrand-500/25 hover:-translate-y-0.5 transition-all cursor-pointer">Apply Photo</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING CIRCULAR PROGRESS BACK-TO-TOP BUTTON -->
+  <button id="scroll-top-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="Back to Top" class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full bg-white dark:bg-navy-800 text-skybrand-500 shadow-xl border border-slate-200 dark:border-skybrand-400/30 flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300 cursor-pointer hover:scale-110">
+    <svg class="w-12 h-12 -rotate-90 absolute inset-0" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5" class="opacity-15"/>
+      <circle id="scroll-top-ring" cx="24" cy="24" r="20" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="125.6" stroke-dashoffset="125.6"/>
+    </svg>
+    <i class="fa-solid fa-arrow-up text-sm relative z-10"></i>
+  </button>
+
+  <!-- MODERN TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] px-5 py-3 rounded-2xl bg-navy-900/95 text-white border border-skybrand-400/40 shadow-2xl backdrop-blur-md text-xs font-bold flex items-center gap-2.5 opacity-0 pointer-events-none translate-y-4 transition-all duration-300">
+    <i id="toast-icon" class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+    <span id="toast-msg">Copied!</span>
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Toast Helper
+    let toastTimer;
+    function showToast(message, isError = false) {
+      const toast = document.getElementById('toast');
+      const icon = document.getElementById('toast-icon');
+      document.getElementById('toast-msg').textContent = message;
+      icon.className = isError
+        ? 'fa-solid fa-circle-exclamation text-amber-400 text-base'
+        : 'fa-solid fa-circle-check text-emerald-400 text-base';
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+      }, 2400);
+    }
+
+    // 1. Day/Night Theme Toggle
+    const htmlEl = document.documentElement;
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    function applyTheme(t) {
+      htmlEl.classList.toggle('dark', t === 'dark');
+      themeIcon.className = t === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+      localStorage.setItem('ahad_theme_v4', t);
+    }
+    applyTheme(localStorage.getItem('ahad_theme_v4') || 'dark');
+    themeToggle.addEventListener('click', () => applyTheme(htmlEl.classList.contains('dark') ? 'light' : 'dark'));
+
+    // 2. Mobile Menu
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.className = mobileMenu.classList.contains('hidden') ? 'fa-solid fa-bars' : 'fa-solid fa-xmark';
+    });
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+      menuIcon.className = 'fa-solid fa-bars';
+    }));
+
+    // 3. Typing Effect
+    const roles = [
+      'BBA Student in Finance & Banking',
+      'Graphics Designer',
+      'MS Excel & Data Specialist',
+      'AI Tools & Web Enthusiast',
+      'Digital Media & Leadership'
+    ];
+    let ri = 0, ci = 0, del = false;
+    const tEl = document.getElementById('typing-text');
+    function typeLoop() {
+      const curr = roles[ri];
+      tEl.textContent = del ? curr.substring(0, --ci) : curr.substring(0, ++ci);
+      let s = del ? 40 : 80;
+      if (!del && ci === curr.length) { s = 1800; del = true; }
+      else if (del && ci === 0) { del = false; ri = (ri + 1) % roles.length; s = 350; }
+      setTimeout(typeLoop, s);
+    }
+    typeLoop();
+
+    // 4. Interactive Hero Particle Network Canvas
+    const canvas = document.getElementById('hero-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    const mouse = { x: null, y: null };
+
+    function resizeCanvas() {
+      canvas.width = canvas.offsetWidth;
+      canvas.height = canvas.offsetHeight;
+      particles = Array.from({ length: window.innerWidth < 768 ? 28 : 55 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: (Math.random() - 0.5) * 0.55,
+        vy: (Math.random() - 0.5) * 0.55,
+        r: Math.random() * 2 + 1
+      }));
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    document.getElementById('home').addEventListener('mousemove', e => {
+      const rect = canvas.getBoundingClientRect();
+      mouse.x = e.clientX - rect.left;
+      mouse.y = e.clientY - rect.top;
+    });
+    document.getElementById('home').addEventListener('mouseleave', () => {
+      mouse.x = null;
+      mouse.y = null;
+    });
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const isDark = htmlEl.classList.contains('dark');
+      const dotColor = isDark ? 'rgba(56, 189, 248, 0.55)' : 'rgba(14, 165, 233, 0.45)';
+
+      particles.forEach((p, i) => {
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = dotColor;
+        ctx.fill();
+
+        for (let j = i + 1; j < particles.length; j++) {
+          const p2 = particles[j];
+          const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+          if (dist < 120) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - dist / 120) * (isDark ? 0.22 : 0.16)})`;
+            ctx.lineWidth = 1;
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.stroke();
+          }
+        }
+        if (mouse.x !== null) {
+          const mDist = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+          if (mDist < 150) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(56, 189, 248, ${(1 - mDist / 150) * 0.38})`;
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.stroke();
+          }
+        }
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // 5. 3D Mouse-Tilt on Hero Photo Frame
+    const tiltEl = document.getElementById('hero-tilt');
+    tiltEl.addEventListener('mousemove', e => {
+      if (window.innerWidth < 1024) return;
+      const r = tiltEl.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      tiltEl.style.transform = `perspective(1000px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg)`;
+    });
+    tiltEl.addEventListener('mouseleave', () => {
+      tiltEl.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
+    });
+
+    // 6. Interactive Skills Filter
+    function filterSkills(cat, btn) {
+      document.querySelectorAll('.skill-tab').forEach(b => {
+        b.className = 'skill-tab px-4 py-2 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-skybrand-500 transition-all cursor-pointer';
+      });
+      btn.className = 'skill-tab active px-4 py-2 rounded-xl text-xs font-bold bg-skybrand-500 text-white shadow-md shadow-skybrand-500/25 transition-all cursor-pointer';
+
+      document.querySelectorAll('.skill-item').forEach(card => {
+        if (cat === 'all' || card.dataset.cat === cat) {
+          card.style.display = 'block';
+          setTimeout(() => card.classList.add('show'), 20);
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // 7. Spotlight Mouse Glow
+    document.querySelectorAll('.spotlight-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mouse-x', (e.clientX - rect.left) + 'px');
+        card.style.setProperty('--mouse-y', (e.clientY - rect.top) + 'px');
+      });
+    });
+
+    // 8. Scroll Reveal, Count-Up Stats & Language Rings
+    let statsAnimated = false;
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('show');
+          e.target.querySelectorAll('.lang-ring').forEach(ring => {
+            ring.style.strokeDashoffset = ring.dataset.offset;
+          });
+          if (!statsAnimated && e.target.querySelector('.counter')) {
+            statsAnimated = true;
+            e.target.querySelectorAll('.counter').forEach(el => {
+              const target = parseFloat(el.dataset.target);
+              const decimals = parseInt(el.dataset.decimals, 10);
+              let current = 0;
+              const step = target / 40;
+              const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                  el.textContent = target.toFixed(decimals);
+                  clearInterval(timer);
+                } else {
+                  el.textContent = current.toFixed(decimals);
+                }
+              }, 25);
+            });
+          }
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+    // 9. Scroll Progress, Active Nav & Floating Back-To-Top Ring
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const topBtn = document.getElementById('scroll-top-btn');
+    const topRing = document.getElementById('scroll-top-ring');
+
+    window.addEventListener('scroll', () => {
+      const top = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const progress = height > 0 ? Math.min(Math.max(top / height, 0), 1) : 0;
+
+      document.getElementById('scroll-progress').style.width = (progress * 100) + '%';
+      topRing.style.strokeDashoffset = 125.6 - (progress * 125.6);
+
+      if (top > 300) {
+        topBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+      } else {
+        topBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+      }
+
+      let currentId = 'home';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 160) currentId = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+      });
+    }, { passive: true });
+
+    // 10. Copy & Toast Notification
+    function copyText(value, message) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value)
+          .then(() => showToast(message))
+          .catch(() => showToast('Copy manually: ' + value));
+      } else {
+        showToast('Copy manually: ' + value);
+      }
+    }
+
+    // 11. WhatsApp & Email Form
+    function sendViaWhatsApp() {
+      const n = document.getElementById('sender-name').value.trim();
+      const m = document.getElementById('sender-message').value.trim();
+      if (!n || !m) return showToast('Please enter your name and message.', true);
+      const url = `https://wa.me/8801806004195?text=${encodeURIComponent(`Hello Ahad,\nMy name is ${n}.\n\n${m}`)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+    function sendViaEmail() {
+      const n = document.getElementById('sender-name').value.trim();
+      const m = document.getElementById('sender-message').value.trim();
+      if (!n || !m) return showToast('Please enter your name and message.', true);
+      window.location.href = `mailto:aahad4045@gmail.com?subject=${encodeURIComponent(`Portfolio Inquiry from ${n}`)}&body=${encodeURIComponent(`Hello Md. Ahad Hossen,\n\n${m}\n\nBest regards,\n${n}`)}`;
+    }
+
+    // 12. Portrait Photo Studio (Passport Upload + Solid BG Auto Removal + Cutout Framing)
+    const PHOTO_KEY = 'ahad_hero_photo_v1';
+    const DEFAULT_PHOTO = {
+      customDataUrl: null,
+      originalDataUrl: null,
+      bgRemoved: false,
+      tolerance: 38,
+      zoom: 1,
+      offsetX: 0,
+      offsetY: 0,
+      styleMode: 'cutout'
+    };
+
+    function loadPhotoSettings() {
+      try {
+        const raw = localStorage.getItem(PHOTO_KEY);
+        if (!raw) return { ...DEFAULT_PHOTO };
+        return { ...DEFAULT_PHOTO, ...JSON.parse(raw) };
+      } catch {
+        return { ...DEFAULT_PHOTO };
+      }
+    }
+
+    let photoSettings = loadPhotoSettings();
+    let draftPhoto = { ...photoSettings };
+    let defaultFailed = false;
+
+    const heroPhotoEl = document.getElementById('hero-photo');
+    const heroFallbackEl = document.getElementById('photo-fallback');
+    const photoModal = document.getElementById('photo-modal');
+    const fileInput = document.getElementById('photo-file-input');
+    const previewPhotoEl = document.getElementById('preview-photo');
+    const previewEmptyEl = document.getElementById('preview-empty');
+    const processingEl = document.getElementById('photo-processing');
+
+    function applyPortraitStyles(imgEl, cfg) {
+      const isCutout = cfg.styleMode === 'cutout';
+      imgEl.className = isCutout
+        ? 'relative z-10 select-none w-[96%] h-[92%] object-contain object-bottom mb-4 cutout-mask drop-shadow-[0_14px_26px_rgba(14,165,233,0.38)] transition-transform duration-150'
+        : 'relative z-10 select-none w-full h-full object-cover object-[50%_18%] transition-transform duration-150';
+      imgEl.style.transform = `translate(${cfg.offsetX}%, ${cfg.offsetY}%) scale(${cfg.zoom})`;
+      imgEl.style.transformOrigin = '50% 85%';
+    }
+
+    function renderHeroPhoto() {
+      const src = photoSettings.customDataUrl || (!defaultFailed ? 'profile.png' : null);
+      if (src) {
+        heroPhotoEl.src = src;
+        applyPortraitStyles(heroPhotoEl, photoSettings);
+        heroPhotoEl.classList.remove('hidden');
+        heroFallbackEl.classList.add('hidden');
+        heroFallbackEl.classList.remove('flex');
+      } else {
+        heroPhotoEl.classList.add('hidden');
+        heroFallbackEl.classList.remove('hidden');
+        heroFallbackEl.classList.add('flex');
+      }
+    }
+
+    heroPhotoEl.addEventListener('error', () => {
+      if (!photoSettings.customDataUrl) {
+        defaultFailed = true;
+        renderHeroPhoto();
+      }
+    });
+
+    function syncModalUI() {
+      const src = draftPhoto.customDataUrl || (!defaultFailed ? 'profile.png' : null);
+      if (src) {
+        previewPhotoEl.src = src;
+        applyPortraitStyles(previewPhotoEl, draftPhoto);
+        previewPhotoEl.classList.remove('hidden');
+        previewEmptyEl.classList.add('hidden');
+      } else {
+        previewPhotoEl.classList.add('hidden');
+        previewEmptyEl.classList.remove('hidden');
+      }
+
+      document.getElementById('upload-btn-label').textContent = draftPhoto.customDataUrl ? 'Change Photo' : 'Upload Passport Photo';
+      document.getElementById('btn-download-png').classList.toggle('hidden', !draftPhoto.customDataUrl);
+      document.getElementById('btn-remove-bg').disabled = !draftPhoto.originalDataUrl;
+      document.getElementById('btn-restore-bg').classList.toggle('hidden', !(draftPhoto.originalDataUrl && draftPhoto.bgRemoved));
+
+      const isCutout = draftPhoto.styleMode === 'cutout';
+      document.getElementById('mode-cutout').className = isCutout
+        ? 'py-2 px-3 rounded-lg text-xs font-bold bg-skybrand-500 text-white shadow transition-all cursor-pointer'
+        : 'py-2 px-3 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-skybrand-500 transition-all cursor-pointer';
+      document.getElementById('mode-framed').className = !isCutout
+        ? 'py-2 px-3 rounded-lg text-xs font-bold bg-skybrand-500 text-white shadow transition-all cursor-pointer'
+        : 'py-2 px-3 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-skybrand-500 transition-all cursor-pointer';
+
+      document.getElementById('tol-slider').value = draftPhoto.tolerance;
+      document.getElementById('tol-val').textContent = draftPhoto.tolerance + '%';
+      document.getElementById('zoom-slider').value = draftPhoto.zoom;
+      document.getElementById('zoom-val').textContent = Math.round(draftPhoto.zoom * 100) + '%';
+      document.getElementById('x-slider').value = draftPhoto.offsetX;
+      document.getElementById('x-val').textContent = draftPhoto.offsetX + '%';
+      document.getElementById('y-slider').value = draftPhoto.offsetY;
+      document.getElementById('y-val').textContent = draftPhoto.offsetY + '%';
+    }
+
+    function openPhotoStudio() {
+      draftPhoto = { ...photoSettings };
+      syncModalUI();
+      photoModal.classList.remove('hidden');
+    }
+
+    function closePhotoStudio() {
+      photoModal.classList.add('hidden');
+    }
+
+    function setProcessing(active) {
+      processingEl.classList.toggle('hidden', !active);
+      processingEl.classList.toggle('flex', active);
+    }
+
+    function colorDistSq(r1, g1, b1, r2, g2, b2) {
+      const dr = r1 - r2, dg = g1 - g2, db = b1 - b2;
+      return dr * dr + dg * dg + db * db;
+    }
+
+    function removeSolidBg(sourceUrl, tolerance) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onerror = () => reject(new Error('Could not process image.'));
+        img.onload = () => {
+          const w = img.width, h = img.height;
+          const c = document.createElement('canvas');
+          c.width = w; c.height = h;
+          const g = c.getContext('2d');
+          g.drawImage(img, 0, 0);
+          const imageData = g.getImageData(0, 0, w, h);
+          const data = imageData.data;
+
+          const samples = [];
+          for (let i = 0; i <= 12; i++) samples.push([Math.min(w - 1, Math.round((i / 12) * (w - 1))), 1]);
+          for (let i = 0; i <= 6; i++) {
+            const y = Math.min(h - 1, Math.round((i / 10) * (h - 1)));
+            samples.push([1, y], [Math.max(0, w - 2), y]);
+          }
+          let rS = 0, gS = 0, bS = 0, cnt = 0;
+          samples.forEach(([sx, sy]) => {
+            const idx = (sy * w + sx) * 4;
+            if (data[idx + 3] > 200) { rS += data[idx]; gS += data[idx + 1]; bS += data[idx + 2]; cnt++; }
+          });
+          if (!cnt) return resolve(sourceUrl);
+          const bgR = rS / cnt, bgG = gS / cnt, bgB = bS / cnt;
+
+          const maxD = (tolerance / 100) * 210;
+          const hardSq = maxD * maxD;
+          const softSq = (maxD * 1.38) * (maxD * 1.38);
+
+          const visited = new Uint8Array(w * h);
+          const removed = new Uint8Array(w * h);
+          const queue = new Int32Array(w * h);
+          let head = 0, tail = 0;
+
+          function enq(x, y) {
+            if (x < 0 || x >= w || y < 0 || y >= h) return;
+            const pos = y * w + x;
+            if (visited[pos]) return;
+            visited[pos] = 1;
+            const idx = pos * 4;
+            if (data[idx + 3] < 20 || colorDistSq(data[idx], data[idx + 1], data[idx + 2], bgR, bgG, bgB) <= hardSq) {
+              removed[pos] = 1;
+              queue[tail++] = pos;
+            }
+          }
+
+          for (let x = 0; x < w; x++) enq(x, 0);
+          for (let y = 0; y < h; y++) { enq(0, y); enq(w - 1, y); }
+
+          while (head < tail) {
+            const pos = queue[head++];
+            const x = pos % w, y = (pos - x) / w;
+            const bIdx = pos * 4;
+            const pR = data[bIdx], pG = data[bIdx + 1], pB = data[bIdx + 2];
+            const nbrs = [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]];
+            for (const [nx, ny] of nbrs) {
+              if (nx < 0 || nx >= w || ny < 0 || ny >= h) continue;
+              const nPos = ny * w + nx;
+              if (visited[nPos]) continue;
+              const nIdx = nPos * 4;
+              const dBg = colorDistSq(data[nIdx], data[nIdx + 1], data[nIdx + 2], bgR, bgG, bgB);
+              const dStep = colorDistSq(data[nIdx], data[nIdx + 1], data[nIdx + 2], pR, pG, pB);
+              if (data[nIdx + 3] < 20 || dBg <= hardSq || (dBg <= softSq && dStep <= 600)) {
+                visited[nPos] = 1; removed[nPos] = 1; queue[tail++] = nPos;
+              }
+            }
+          }
+
+          for (let y = 0; y < h; y++) {
+            for (let x = 0; x < w; x++) {
+              const pos = y * w + x, idx = pos * 4;
+              if (removed[pos]) {
+                data[idx + 3] = 0;
+              } else if (
+                (x > 0 && removed[pos - 1]) ||
+                (x < w - 1 && removed[pos + 1]) ||
+                (y > 0 && removed[pos - w]) ||
+                (y < h - 1 && removed[pos + w])
+              ) {
+                const dBg = Math.sqrt(colorDistSq(data[idx], data[idx + 1], data[idx + 2], bgR, bgG, bgB));
+                const factor = Math.max(0.18, Math.min(1, dBg / Math.max(1, maxD * 1.35)));
+                data[idx + 3] = Math.round(data[idx + 3] * factor);
+                if (dBg < maxD * 1.25) {
+                  data[idx] = Math.round(data[idx] * 0.92);
+                  data[idx + 1] = Math.round(data[idx + 1] * 0.92);
+                  data[idx + 2] = Math.round(data[idx + 2] * 0.92);
+                }
+              }
+            }
+          }
+          g.putImageData(imageData, 0, 0);
+          resolve(c.toDataURL('image/png'));
+        };
+        img.src = sourceUrl;
+      });
+    }
+
+    function handlePhotoFile(file) {
+      if (!file) return;
+      if (!file.type.startsWith('image/')) return showToast('Please select a PNG, JPG, or WebP image file.', true);
+      setProcessing(true);
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const scale = Math.min(1, 900 / Math.max(img.width, img.height));
+          const w = Math.max(1, Math.round(img.width * scale));
+          const h = Math.max(1, Math.round(img.height * scale));
+          const c = document.createElement('canvas');
+          c.width = w; c.height = h;
+          const g = c.getContext('2d');
+          g.drawImage(img, 0, 0, w, h);
+          const pixels = g.getImageData(0, 0, w, h).data;
+          let tCount = 0;
+          const step = Math.max(4, Math.floor(pixels.length / (4 * 2000)) * 4);
+          for (let i = 3; i < pixels.length; i += step) if (pixels[i] < 200) tCount++;
+          const hasAlpha = tCount > 15;
+          const dataUrl = hasAlpha ? c.toDataURL('image/png') : c.toDataURL('image/webp', 0.92);
+          defaultFailed = false;
+          draftPhoto = {
+            ...DEFAULT_PHOTO,
+            customDataUrl: dataUrl,
+            originalDataUrl: dataUrl,
+            bgRemoved: hasAlpha,
+            offsetY: hasAlpha ? 2 : 0,
+            styleMode: hasAlpha ? 'cutout' : 'framed'
+          };
+          setProcessing(false);
+          syncModalUI();
+          showToast(hasAlpha ? 'Transparent cutout photo loaded!' : 'Passport photo loaded! Try Auto Remove BG if needed.');
+        };
+        img.onerror = () => { setProcessing(false); showToast('Invalid image file.', true); };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    document.getElementById('open-photo-studio').addEventListener('click', openPhotoStudio);
+    heroFallbackEl.addEventListener('click', openPhotoStudio);
+    document.getElementById('close-photo-modal').addEventListener('click', closePhotoStudio);
+    document.getElementById('btn-cancel-photo').addEventListener('click', closePhotoStudio);
+    photoModal.addEventListener('click', e => { if (e.target === photoModal) closePhotoStudio(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !photoModal.classList.contains('hidden')) closePhotoStudio(); });
+
+    document.getElementById('btn-upload-photo').addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', e => {
+      const f = e.target.files[0];
+      e.target.value = '';
+      handlePhotoFile(f);
+    });
+
+    const dropzone = document.getElementById('photo-dropzone');
+    dropzone.addEventListener('dragover', e => { e.preventDefault(); dropzone.classList.add('border-skybrand-400', 'scale-[1.02]'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('border-skybrand-400', 'scale-[1.02]'));
+    dropzone.addEventListener('drop', e => {
+      e.preventDefault();
+      dropzone.classList.remove('border-skybrand-400', 'scale-[1.02]');
+      handlePhotoFile(e.dataTransfer.files[0]);
+    });
+
+    document.getElementById('mode-cutout').addEventListener('click', () => { draftPhoto.styleMode = 'cutout'; syncModalUI(); });
+    document.getElementById('mode-framed').addEventListener('click', () => { draftPhoto.styleMode = 'framed'; syncModalUI(); });
+
+    document.getElementById('tol-slider').addEventListener('input', e => {
+      draftPhoto.tolerance = Number(e.target.value);
+      document.getElementById('tol-val').textContent = draftPhoto.tolerance + '%';
+    });
+    document.getElementById('zoom-slider').addEventListener('input', e => {
+      draftPhoto.zoom = Number(e.target.value);
+      syncModalUI();
+    });
+    document.getElementById('x-slider').addEventListener('input', e => {
+      draftPhoto.offsetX = Number(e.target.value);
+      syncModalUI();
+    });
+    document.getElementById('y-slider').addEventListener('input', e => {
+      draftPhoto.offsetY = Number(e.target.value);
+      syncModalUI();
+    });
+
+    document.getElementById('btn-remove-bg').addEventListener('click', async () => {
+      const src = draftPhoto.originalDataUrl || draftPhoto.customDataUrl;
+      if (!src) return;
+      setProcessing(true);
+      try {
+        const res = await removeSolidBg(src, draftPhoto.tolerance);
+        draftPhoto.customDataUrl = res;
+        draftPhoto.bgRemoved = true;
+        draftPhoto.styleMode = 'cutout';
+        syncModalUI();
+      } catch {
+        showToast('Could not remove background automatically.', true);
+      } finally {
+        setProcessing(false);
+      }
+    });
+
+    document.getElementById('btn-restore-bg').addEventListener('click', () => {
+      if (!draftPhoto.originalDataUrl) return;
+      draftPhoto.customDataUrl = draftPhoto.originalDataUrl;
+      draftPhoto.bgRemoved = false;
+      draftPhoto.styleMode = 'framed';
+      syncModalUI();
+    });
+
+    document.getElementById('btn-download-png').addEventListener('click', () => {
+      if (!draftPhoto.customDataUrl) return;
+      const a = document.createElement('a');
+      a.href = draftPhoto.customDataUrl;
+      a.download = 'profile.png';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showToast('Saved as profile.png!');
+    });
+
+    document.getElementById('btn-apply-photo').addEventListener('click', () => {
+      photoSettings = { ...draftPhoto };
+      try {
+        localStorage.setItem(PHOTO_KEY, JSON.stringify(photoSettings));
+        renderHeroPhoto();
+        closePhotoStudio();
+        showToast('Profile photo updated!');
+      } catch {
+        showToast('Image is too large for browser storage. Try a smaller photo.', true);
+      }
+    });
+
+    document.getElementById('btn-reset-photo').addEventListener('click', () => {
+      photoSettings = { ...DEFAULT_PHOTO };
+      draftPhoto = { ...DEFAULT_PHOTO };
+      defaultFailed = false;
+      localStorage.removeItem(PHOTO_KEY);
+      renderHeroPhoto();
+      closePhotoStudio();
+      showToast('Reset to default profile.png slot.');
+    });
+
+    renderHeroPhoto();
+  </script>
+</body>
+</html>
